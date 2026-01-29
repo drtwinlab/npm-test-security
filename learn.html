@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8" />
+    <title>Test Environment</title>
+
+    <style>
+      /* Общие настройки для красоты */
+      body {
+        background-color: #f0f2f5;
+        font-family: 'Segoe UI', Helvetica, Arial, sans-serif;
+      }
+
+      .field {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        grid-template-rows: 1fr 1fr 1fr;
+        width: 150px;
+        margin-top: 20px;
+      }
+      
+      .cell {
+        width: 50px;
+        height: 50px;
+        border: 1px solid black;
+        margin: -1px 0 0 -1px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 32px;
+      }
+      .cell:hover {
+        background-color: #dbdbdb;
+        cursor: pointer;
+      }
+      .container{
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        justify-content: center;
+        align-items: center;
+        margin-top: 5vh;
+      }
+      h3 {
+        margin: 0;
+      }
+      #buttons {
+        margin-top: 20px;
+      }
+      button {
+        height: 40px;
+        width: 40px;
+        font-size: 16px;
+        cursor: pointer;
+
+      }
+      .remove {
+        display: none;
+        padding: 0;
+        margin: 0;
+        line-height: 0;
+      }
+
+    </style>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/dompurify/3.0.6/purify.min.js" defer></script>
+    <script src="learn.js" defer></script> 
+  </head>
+ 
+  <body>
+    <div id="container" class="container">
+    <h3 id="headline">Hi!</h3>
+
+    </div>
+  </body>
+</html>
