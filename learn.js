@@ -1,6 +1,23 @@
-let uniqueID = "";
+import { v4 } from 'uuid';
+import PasswordValidator from 'password-validator';
 
-console.log(uniqueID)
+const schema = new PasswordValidator();
+// Add properties to it
+schema
+.is().min(8)                                    // Minimum length 8
+.is().max(100)                                  // Maximum length 100
+.has().uppercase()                              // Must have uppercase letters
+.has().lowercase()                              // Must have lowercase letters
+.has().digits(2)                                // Must have at least 2 digits
+.has().not().spaces()                           // Should not have spaces
+.is().not().oneOf(['Passw0rd', 'Password123']); // Blacklist these values
+
+console.log("--- Проверка паролей ---");
+
+const userID = v4();
+const userPassword = "12345";
+const adminPassword = 'validPASS123';
+console.log(schema.validate(userID, { list: true }))
 
 
 
